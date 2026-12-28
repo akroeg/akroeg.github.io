@@ -1,7 +1,7 @@
-# andrey85melnikov-ui.github.io
+# akroeg.github.io
 
 Страница-визитка и короткие ссылки для проектов на GitHub:
 
-- **Главная:** https://andrey85melnikov-ui.github.io/
-- **SolidWorks Export Macros (STEP & STL):** https://andrey85melnikov-ui.github.io/sw
-- **AI Chat Vault — Obsidian Sync:** https://andrey85melnikov-ui.github.io/ai
+- **Главная:** https://akroeg.github.io/
+- **SolidWorks Export Macros (STEP & STL):** https://akroeg.github.io/sw
+- **AI Chat Vault — Obsidian Sync:** https://akroeg.github.io/ai
